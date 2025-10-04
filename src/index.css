@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+input{
+    border: 1px solid;
+    margin-top: 5px;
+}
